@@ -1,0 +1,7 @@
+torch>=2.6
+transformers>=4.50
+accelerate>=1.0
+numpy>=1.26
+sympy>=1.12
+pylatexenc>=2.10
+pytest>=8.0
